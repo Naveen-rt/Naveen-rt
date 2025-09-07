@@ -1,7 +1,7 @@
 ## Hi there 👋 It's me Naveen
 
 Fullstack Developer @ Fresher
-<img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">
+<img align="right" width="370" height="290" src="https://github.com/user-attachments/assets/b25c6d4a-33df-48ed-90ed-5f3a8cec90a1">
 - 🔭 Here's my [portfolio](https://hareesh.web.app/)                                                 
 - 🌱 I’m currently learning DSA and Integrating AI to upskill my workflow.
 - Bachelors Degree in Electronics and Communication Engineering.
